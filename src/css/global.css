@@ -1,0 +1,23 @@
+/* Header container */
+header {
+  background-color: #004b8d; /* Fidelity blue */
+  display: flex;
+  align-items: center;   /* Vertically center the logo */
+  padding: 10px 20px;    /* Space inside header */
+  height: 100px;         /* Header height */
+}
+
+/* Logo styles */
+header img {
+  height: 80%;           /* Fill most of the header height */
+  width: auto;           /* Maintain aspect ratio */
+  margin-left: 10px;     /* Small gap from the left edge */
+}
+
+footer {
+  background-color: #608BC1; /* Your chosen color */
+  color: white;              /* White text for contrast */
+  text-align: center;
+  padding: 1px;
+  font-size: 14px;
+}
